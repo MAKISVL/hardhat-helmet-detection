@@ -1,0 +1,35 @@
+Содержимое загруженного проекта:
+
+README.md — 0.00 MB
+README_LOCAL_RUN.txt — 0.00 MB
+app.py — 0.03 MB
+history_images/
+history_images/20260705_135305_nSI8Ijw1ZSpthArLppN0.jpg — 0.03 MB
+history_images/20260705_135353_nSI8Ijw1ZSpthArLppN0.jpg — 0.03 MB
+history_images/20260705_135403_nSI8Ijw1ZSpthArLppN0.jpg — 0.03 MB
+history_images/20260705_135435_nSI8Ijw1ZSpthArLppN0.jpg — 0.03 MB
+history_images/20260705_140720_nSI8Ijw1ZSpthArLppN0.jpg — 0.03 MB
+history_images/20260705_140739_nSI8Ijw1ZSpthArLppN0.jpg — 0.03 MB
+history_images/20260705_140747_nSI8Ijw1ZSpthArLppN0.jpg — 0.03 MB
+history_images/20260705_140803_nSI8Ijw1ZSpthArLppN0.jpg — 0.03 MB
+history_images/20260705_140828_nSI8Ijw1ZSpthArLppN0.jpg — 0.03 MB
+history_images/20260705_171040_nSI8Ijw1ZSpthArLppN0.jpg — 0.03 MB
+requirements.txt — 0.00 MB
+results/
+results/architecture_1_yolov8_binary.json — 0.00 MB
+results/architecture_2_yolov5_binary.json — 0.00 MB
+results/architecture_3_faster_rcnn_binary.json — 0.00 MB
+results/architecture_4_yolov10_binary.json — 0.00 MB
+results/architecture_5_retinanet_binary.json — 0.00 MB
+results/comparison_summary.json — 0.00 MB
+results/comparison_table.csv — 0.00 MB
+results/comparison_table.xlsx — 0.01 MB
+results/demo_history.json — 0.00 MB
+run_linux_mac.sh — 0.00 MB
+run_windows.bat — 0.00 MB
+weights/
+weights/faster_rcnn_binary_best.pt — 165.38 MB
+weights/retinanet_binary_best.pt — 139.07 MB
+weights/yolov10_binary_best.pt — 5.48 MB
+weights/yolov5_binary_best.pt — 40.28 MB
+weights/yolov8_binary_best.pt — 5.96 MB

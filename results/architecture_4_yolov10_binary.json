@@ -1,0 +1,180 @@
+{
+    "architecture": "YOLOv10n (Binary)",
+    "approach": "One-stage, NMS-free, dual label assignments (one-to-one + one-to-many)",
+    "backbone": "Enhanced CSPNet (YOLOv10)",
+    "input_size": "640x640",
+    "epochs": 30,
+    "batch_size": 32,
+    "optimizer": "auto (SGD/AdamW, Ultralytics)",
+    "learning_rate": 0.01,
+    "momentum": 0.937,
+    "weight_decay": 0.0005,
+    "lr_scheduler": "cosine (Ultralytics default)",
+    "pretrained": "COCO (yolov10n.pt)",
+    "precision": 0.9208,
+    "recall": 0.8772,
+    "mAP50": 0.9406,
+    "mAP50_95": 0.6167,
+    "f1_score": 0.8985,
+    "true_positives": 4197,
+    "false_positives": 208,
+    "false_negatives": 743,
+    "avg_time_ms": 11.05,
+    "fps": 90.5,
+    "model_size_mb": 5.48,
+    "strengths": "NMS-free инференс за счёт one-to-one head — стабильная низкая задержка без постобработки; dual label assignments (one-to-one + one-to-many) улучшают обучение; очень компактная модель (~6 MB); одна из самых высоких скоростей инференса среди всех архитектур.",
+    "weaknesses": "Новая архитектура с меньшим объёмом проверенных production-кейсов; нано-версия ограничена в точности на мелких и перекрытых объектах; one-to-one matching может пропускать объекты в очень плотных сценах.",
+    "train_history": [
+        {
+            "epoch": 1,
+            "loss": 5.9121,
+            "time_s": 55.3
+        },
+        {
+            "epoch": 2,
+            "loss": 4.6254,
+            "time_s": 37.9
+        },
+        {
+            "epoch": 3,
+            "loss": 4.1247,
+            "time_s": 36.8
+        },
+        {
+            "epoch": 4,
+            "loss": 4.0006,
+            "time_s": 36.8
+        },
+        {
+            "epoch": 5,
+            "loss": 3.8706,
+            "time_s": 36.9
+        },
+        {
+            "epoch": 6,
+            "loss": 3.7969,
+            "time_s": 36.6
+        },
+        {
+            "epoch": 7,
+            "loss": 3.739,
+            "time_s": 36.9
+        },
+        {
+            "epoch": 8,
+            "loss": 3.6294,
+            "time_s": 36.5
+        },
+        {
+            "epoch": 9,
+            "loss": 3.5677,
+            "time_s": 36.7
+        },
+        {
+            "epoch": 10,
+            "loss": 3.5562,
+            "time_s": 36.9
+        },
+        {
+            "epoch": 11,
+            "loss": 3.5071,
+            "time_s": 36.7
+        },
+        {
+            "epoch": 12,
+            "loss": 3.4767,
+            "time_s": 36.6
+        },
+        {
+            "epoch": 13,
+            "loss": 3.4465,
+            "time_s": 36.6
+        },
+        {
+            "epoch": 14,
+            "loss": 3.4111,
+            "time_s": 36.6
+        },
+        {
+            "epoch": 15,
+            "loss": 3.3792,
+            "time_s": 36.8
+        },
+        {
+            "epoch": 16,
+            "loss": 3.3216,
+            "time_s": 36.6
+        },
+        {
+            "epoch": 17,
+            "loss": 3.3116,
+            "time_s": 36.7
+        },
+        {
+            "epoch": 18,
+            "loss": 3.264,
+            "time_s": 36.5
+        },
+        {
+            "epoch": 19,
+            "loss": 3.2465,
+            "time_s": 36.7
+        },
+        {
+            "epoch": 20,
+            "loss": 3.2356,
+            "time_s": 36.8
+        },
+        {
+            "epoch": 21,
+            "loss": 3.081,
+            "time_s": 38.8
+        },
+        {
+            "epoch": 22,
+            "loss": 3.0416,
+            "time_s": 36.1
+        },
+        {
+            "epoch": 23,
+            "loss": 2.9788,
+            "time_s": 36.0
+        },
+        {
+            "epoch": 24,
+            "loss": 2.9496,
+            "time_s": 36.1
+        },
+        {
+            "epoch": 25,
+            "loss": 2.9416,
+            "time_s": 36.0
+        },
+        {
+            "epoch": 26,
+            "loss": 2.9146,
+            "time_s": 36.3
+        },
+        {
+            "epoch": 27,
+            "loss": 2.8957,
+            "time_s": 36.0
+        },
+        {
+            "epoch": 28,
+            "loss": 2.8721,
+            "time_s": 35.9
+        },
+        {
+            "epoch": 29,
+            "loss": 2.8378,
+            "time_s": 35.9
+        },
+        {
+            "epoch": 30,
+            "loss": 2.8492,
+            "time_s": 36.0
+        }
+    ],
+    "timestamp": "2026-07-01T23:43:34.948356"
+}

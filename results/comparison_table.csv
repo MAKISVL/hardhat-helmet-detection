@@ -1,0 +1,6 @@
+﻿Архитектура,Подход,mAP@0.5,mAP@0.5:0.95,Precision,Recall,F1,FP,FN,FPS,Время (мс),Размер (MB),Взвеш. оценка
+YOLOv5m (Binary),"One-stage, anchor-based",0.9589,0.6347,0.9379,0.9122,0.9249,240,440,119.0,8.4,40.28,0.9393
+YOLOv10n (Binary),"One-stage, NMS-free, dual label assignments (one-to-one + one-to-many)",0.9406,0.6167,0.9208,0.8772,0.8985,208,743,90.5,11.05,5.48,0.8872
+YOLOv8n (Binary),"One-stage, anchor-free",0.9484,0.624,0.9167,0.9003,0.9171,186,599,70.5,14.19,5.96,0.8545
+"RetinaNet (ResNet50-FPN v2, Binary)",One-stage detector with Focal Loss,0.9178,0.5738,0.9156,0.8921,0.9037,406,533,36.0,27.75,139.07,0.6841
+"Faster R-CNN (ResNet50-FPN v2, Binary)",Two-stage detector with Region Proposal Network (RPN),0.9158,0.5778,0.915,0.9263,0.9206,425,364,21.7,46.09,165.38,0.6425

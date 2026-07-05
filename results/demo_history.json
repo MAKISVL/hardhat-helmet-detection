@@ -1,0 +1,122 @@
+[
+    {
+        "timestamp": "2026-07-05T13:53:05.708477",
+        "filename": "nSI8Ijw1ZSpthArLppN0.jpg",
+        "architecture": "YOLOv5m (лучшая)",
+        "conf_threshold": 0.5,
+        "total_detections": 15,
+        "with_helmet": 8,
+        "without_helmet": 7,
+        "avg_conf": 0.8055,
+        "inference_ms": 417.36,
+        "result_image": "/content/drive/MyDrive/hardhat_practice/history_images/20260705_135305_nSI8Ijw1ZSpthArLppN0.jpg"
+    },
+    {
+        "timestamp": "2026-07-05T13:53:53.605217",
+        "filename": "nSI8Ijw1ZSpthArLppN0.jpg",
+        "architecture": "YOLOv8n",
+        "conf_threshold": 0.5,
+        "total_detections": 15,
+        "with_helmet": 7,
+        "without_helmet": 8,
+        "avg_conf": 0.7569,
+        "inference_ms": 376.91,
+        "result_image": "/content/drive/MyDrive/hardhat_practice/history_images/20260705_135353_nSI8Ijw1ZSpthArLppN0.jpg"
+    },
+    {
+        "timestamp": "2026-07-05T13:54:03.767213",
+        "filename": "nSI8Ijw1ZSpthArLppN0.jpg",
+        "architecture": "YOLOv10n",
+        "conf_threshold": 0.5,
+        "total_detections": 15,
+        "with_helmet": 7,
+        "without_helmet": 8,
+        "avg_conf": 0.7588,
+        "inference_ms": 315.52,
+        "result_image": "/content/drive/MyDrive/hardhat_practice/history_images/20260705_135403_nSI8Ijw1ZSpthArLppN0.jpg"
+    },
+    {
+        "timestamp": "2026-07-05T13:54:35.723446",
+        "filename": "nSI8Ijw1ZSpthArLppN0.jpg",
+        "architecture": "YOLOv10n",
+        "conf_threshold": 0.5,
+        "total_detections": 15,
+        "with_helmet": 7,
+        "without_helmet": 8,
+        "avg_conf": 0.7588,
+        "inference_ms": 52.43,
+        "result_image": "/content/drive/MyDrive/hardhat_practice/history_images/20260705_135435_nSI8Ijw1ZSpthArLppN0.jpg"
+    },
+    {
+        "timestamp": "2026-07-05T14:07:20.197476",
+        "filename": "nSI8Ijw1ZSpthArLppN0.jpg",
+        "architecture": "YOLOv5m (лучшая)",
+        "conf_threshold": 0.7,
+        "total_detections": 13,
+        "with_helmet": 8,
+        "without_helmet": 5,
+        "avg_conf": 0.8388,
+        "inference_ms": 168.45,
+        "result_image": "/content/drive/MyDrive/hardhat_practice/history_images/20260705_140720_nSI8Ijw1ZSpthArLppN0.jpg"
+    },
+    {
+        "timestamp": "2026-07-05T14:07:39.665076",
+        "filename": "nSI8Ijw1ZSpthArLppN0.jpg",
+        "architecture": "YOLOv8n",
+        "conf_threshold": 0.7,
+        "total_detections": 11,
+        "with_helmet": 5,
+        "without_helmet": 6,
+        "avg_conf": 0.8069,
+        "inference_ms": 185.13,
+        "result_image": "/content/drive/MyDrive/hardhat_practice/history_images/20260705_140739_nSI8Ijw1ZSpthArLppN0.jpg"
+    },
+    {
+        "timestamp": "2026-07-05T14:07:47.373949",
+        "filename": "nSI8Ijw1ZSpthArLppN0.jpg",
+        "architecture": "YOLOv10n",
+        "conf_threshold": 0.7,
+        "total_detections": 11,
+        "with_helmet": 5,
+        "without_helmet": 6,
+        "avg_conf": 0.809,
+        "inference_ms": 178.74,
+        "result_image": "/content/drive/MyDrive/hardhat_practice/history_images/20260705_140747_nSI8Ijw1ZSpthArLppN0.jpg"
+    },
+    {
+        "timestamp": "2026-07-05T14:08:03.521797",
+        "filename": "nSI8Ijw1ZSpthArLppN0.jpg",
+        "architecture": "Faster R-CNN",
+        "conf_threshold": 0.7,
+        "total_detections": 15,
+        "with_helmet": 7,
+        "without_helmet": 8,
+        "avg_conf": 0.9827,
+        "inference_ms": 428.45,
+        "result_image": "/content/drive/MyDrive/hardhat_practice/history_images/20260705_140803_nSI8Ijw1ZSpthArLppN0.jpg"
+    },
+    {
+        "timestamp": "2026-07-05T14:08:28.130871",
+        "filename": "nSI8Ijw1ZSpthArLppN0.jpg",
+        "architecture": "RetinaNet",
+        "conf_threshold": 0.7,
+        "total_detections": 10,
+        "with_helmet": 7,
+        "without_helmet": 3,
+        "avg_conf": 0.8974,
+        "inference_ms": 167.69,
+        "result_image": "/content/drive/MyDrive/hardhat_practice/history_images/20260705_140828_nSI8Ijw1ZSpthArLppN0.jpg"
+    },
+    {
+        "timestamp": "2026-07-05T17:10:40.944135",
+        "filename": "nSI8Ijw1ZSpthArLppN0.jpg",
+        "architecture": "YOLOv5m (лучшая)",
+        "conf_threshold": 0.5,
+        "total_detections": 15,
+        "with_helmet": 8,
+        "without_helmet": 7,
+        "avg_conf": 0.8055,
+        "inference_ms": 397.21,
+        "result_image": "/content/drive/MyDrive/hardhat_practice/history_images/20260705_171040_nSI8Ijw1ZSpthArLppN0.jpg"
+    }
+]

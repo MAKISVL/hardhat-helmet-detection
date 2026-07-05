@@ -1,0 +1,105 @@
+{
+    "architecture": "RetinaNet (ResNet50-FPN v2, Binary)",
+    "approach": "One-stage detector with Focal Loss",
+    "backbone": "ResNet50 + Feature Pyramid Network v2",
+    "input_size": "800 (min) — 1333 (max)",
+    "epochs": 15,
+    "batch_size": 8,
+    "optimizer": "SGD",
+    "learning_rate": 0.005,
+    "momentum": 0.9,
+    "weight_decay": 0.0005,
+    "lr_scheduler": "StepLR (step=8, gamma=0.1)",
+    "pretrained": "COCO (torchvision DEFAULT weights)",
+    "precision": 0.9156,
+    "recall": 0.8921,
+    "mAP50": 0.9178,
+    "mAP50_95": 0.5738,
+    "f1_score": 0.9037,
+    "true_positives": 4407,
+    "false_positives": 406,
+    "false_negatives": 533,
+    "avg_time_ms": 27.75,
+    "fps": 36.0,
+    "model_size_mb": 139.07,
+    "strengths": "Focal Loss эффективно решает проблему дисбаланса фон/объекты, характерную для one-stage детекторов; FPN обеспечивает надёжную детекцию объектов разных масштабов; быстрее two-stage детекторов (нет второй стадии уточнения); плотная сетка анкоров даёт хорошее покрытие мелких объектов.",
+    "weaknesses": "Медленнее и тяжелее чистых YOLO-архитектур; большой размер модели (~140 MB) и высокие требования к VRAM; Focal Loss занижает confidence-скоры, из-за чего при фиксированном пороге conf=0.5 возможен пониженный recall; не подходит для real-time на edge-устройствах.",
+    "train_history": [
+        {
+            "epoch": 1,
+            "loss": 0.4135,
+            "time_s": 356.4
+        },
+        {
+            "epoch": 2,
+            "loss": 0.2942,
+            "time_s": 354.8
+        },
+        {
+            "epoch": 3,
+            "loss": 0.2562,
+            "time_s": 354.8
+        },
+        {
+            "epoch": 4,
+            "loss": 0.2335,
+            "time_s": 355.0
+        },
+        {
+            "epoch": 5,
+            "loss": 0.2147,
+            "time_s": 355.0
+        },
+        {
+            "epoch": 6,
+            "loss": 0.198,
+            "time_s": 355.2
+        },
+        {
+            "epoch": 7,
+            "loss": 0.1852,
+            "time_s": 354.9
+        },
+        {
+            "epoch": 8,
+            "loss": 0.1733,
+            "time_s": 355.5
+        },
+        {
+            "epoch": 9,
+            "loss": 0.1537,
+            "time_s": 355.2
+        },
+        {
+            "epoch": 10,
+            "loss": 0.1496,
+            "time_s": 355.1
+        },
+        {
+            "epoch": 11,
+            "loss": 0.1473,
+            "time_s": 354.9
+        },
+        {
+            "epoch": 12,
+            "loss": 0.1448,
+            "time_s": 355.4
+        },
+        {
+            "epoch": 13,
+            "loss": 0.1429,
+            "time_s": 354.8
+        },
+        {
+            "epoch": 14,
+            "loss": 0.1411,
+            "time_s": 355.0
+        },
+        {
+            "epoch": 15,
+            "loss": 0.1392,
+            "time_s": 355.0
+        }
+    ],
+    "timestamp": "2026-07-02T01:20:59.169341"
+}
